@@ -6,7 +6,7 @@ print("Verificando imagens em:", TEST_DIR)
 
 for root, dirs, files in os.walk(TEST_DIR):
     for file in files:
-        if file.lower().endswith(('.png', '.jpg', '.jpeg', '.pgn')):
+        if file.lower().endswith(('.png', '.jpg', '.jpeg')):
             caminho_arquivo = os.path.join(root, file)
             try:
                 imagem = Image.open(caminho_arquivo)

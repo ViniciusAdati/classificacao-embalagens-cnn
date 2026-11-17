@@ -1,0 +1,60 @@
+=== Validação Dataset - modelo_sem_aug ===
+              precision    recall  f1-score   support
+
+ brown-glass       0.00      0.00      0.00         0
+   cardboard       0.00      0.00      0.00         0
+ green-glass       0.00      0.00      0.00         0
+       metal       0.00      0.00      0.00         0
+     plastic       0.79      0.84      0.82       132
+ white-glass       0.98      0.88      0.93       775
+
+    accuracy                           0.87       907
+   macro avg       0.30      0.29      0.29       907
+weighted avg       0.95      0.87      0.91       907
+
+
+=== Fotos Reais (12 imgs) - modelo_sem_aug ===
+              precision    recall  f1-score   support
+
+ brown-glass       1.00      1.00      1.00         2
+   cardboard       0.00      0.00      0.00         2
+ green-glass       0.00      0.00      0.00         1
+       metal       1.00      1.00      1.00         2
+     plastic       0.40      0.50      0.44         4
+ white-glass       0.00      0.00      0.00         1
+
+    accuracy                           0.50        12
+   macro avg       0.40      0.42      0.41        12
+weighted avg       0.47      0.50      0.48        12
+
+
+=== Validação Dataset - modelo_com_aug ===
+              precision    recall  f1-score   support
+
+ brown-glass       0.00      0.00      0.00         0
+   cardboard       0.00      0.00      0.00         0
+ green-glass       0.00      0.00      0.00         0
+       metal       0.00      0.00      0.00         0
+     plastic       0.49      0.79      0.61       132
+ white-glass       0.97      0.81      0.88       775
+
+    accuracy                           0.80       907
+   macro avg       0.24      0.27      0.25       907
+weighted avg       0.90      0.80      0.84       907
+
+
+=== Fotos Reais (12 imgs) - modelo_com_aug ===
+              precision    recall  f1-score   support
+
+ brown-glass       1.00      0.50      0.67         2
+   cardboard       0.50      0.50      0.50         2
+ green-glass       0.50      1.00      0.67         1
+       metal       0.67      1.00      0.80         2
+     plastic       0.75      0.75      0.75         4
+ white-glass       0.00      0.00      0.00         1
+
+    accuracy                           0.67        12
+   macro avg       0.57      0.62      0.56        12
+weighted avg       0.65      0.67      0.63        12
+
+
