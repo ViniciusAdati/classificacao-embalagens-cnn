@@ -1,5 +1,7 @@
 # 📦 Classificação de Materiais de Embalagens com CNN e Data Augmentation
 
+> Projeto acadêmico do IFSP · Python · TensorFlow/Keras · Pillow
+
 Este projeto utiliza Visão Computacional e Redes Neurais Convolucionais (CNNs) com TensorFlow/Keras para classificar imagens de embalagens e recipientes em **6 categorias de materiais**: `brown-glass`, `cardboard`, `green-glass`, `metal`, `plastic` e `white-glass`.
 
 O estudo compara o desempenho de uma CNN treinada sem alterações nas imagens contra a mesma arquitetura treinada com **Data Augmentation**, analisando o comportamento em validação estatística e em um conjunto de teste real capturado em ambiente doméstico.
@@ -29,6 +31,18 @@ Os gráficos completos de curvas de aprendizado (`curvas_*.png`), matrizes de co
 | :-------------------------- | :---------------------------: | :-----------------------: | :--------------------: | :------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Modelo sem Augmentation** | ~72% (época 15) / 87% (split) |     **50,0%** (6/12)      |        **0.41**        | Forte _overfitting_ (treino chegou a ~97% enquanto _val_loss_ subiu acima de 1.75). Falhou totalmente em `cardboard` e `green-glass`.              |
 | **Modelo com Augmentation** | ~76% (época 15) / 80% (split) |     **66,7%** (8/12)      |        **0.56**        | Curvas de treino e validação convergentes (_val_loss_ caiu até ~0.64). Elevou o F1 de `plastic` de 0.44 para **0.75** e `cardboard` para **0.50**. |
+
+### Curvas de aprendizado
+
+| Sem augmentation | Com augmentation |
+|:---:|:---:|
+| ![Curvas sem augmentation](results/curvas_modelo_sem_aug.png) | ![Curvas com augmentation](results/curvas_modelo_com_aug.png) |
+
+### Matrizes de confusão nas 12 fotos reais
+
+| Sem augmentation | Com augmentation |
+|:---:|:---:|
+| ![Matriz sem augmentation](results/matriz_fotos_reais_modelo_sem_aug.png) | ![Matriz com augmentation](results/matriz_fotos_reais_modelo_com_aug.png) |
 
 ---
 
